@@ -2,29 +2,43 @@
 <html>
   <head>
     <title>SPPU Result</title>
+    <style>
+      body {
+        text-align: center;
+        font-family: Arial, sans-serif;
+      }
+      #resultSection {
+        display: none;
+      }
+    </style>
   </head>
-  <body style="text-align: center; font-family: Arial">
+  <body>
     <h1>SPPU PUNE UNIVERSITY FIRST YEAR RESULT</h1>
 
     <div id="formSection">
-      <input type="text" placeholder="Enter Mother Name" /><br /><br />
-      <input type="text" placeholder="Enter Seat Number" /><br /><br />
+      <input
+        type="text"
+        id="motherName"
+        placeholder="Enter Mother Name"
+      /><br /><br />
+      <input
+        type="text"
+        id="seatNumber"
+        placeholder="Enter Seat Number"
+      /><br /><br />
       <button onclick="showResult()">Continue</button>
     </div>
 
-    <div id="resultSection" style="display: none">
+    <div id="resultSection">
       <h2>Your Result</h2>
 
-      <img
-        src="file:///C:/Users/User/Downloads/image.jpeg.jpg"
-        width="400"
-      /><br /><br />
+      <!-- Use relative path (place image in same folder as HTML file) -->
+      <img src="image.jpeg.jpg" width="400" alt="Result Image" /><br /><br />
 
-      <audio id="audio" autoplay>
-        <source
-          src="C:\Users\User\Downloads\ReelAudio-18816 (1).mp3"
-          type="audio/mpeg"
-        />
+      <!-- Use relative path for audio file -->
+      <audio id="audio" controls>
+        <source src="ReelAudio.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
       </audio>
     </div>
 
